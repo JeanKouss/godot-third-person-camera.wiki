@@ -1,0 +1,26 @@
+# Godot Third Person Camera
+
+<p align="center">
+    <img src="https://github.com/JeanKouss/godot-third-person-camera/blob/2c5c0ac14590586bddad0ff7b812f8dcffb86c4d/TPC-readme-assets/ThirdPersonCamera.svg" width="200" alt="Godot third person camera icon">
+
+</p>
+
+You need a third person camera in your game? 
+You don't need to create a new scene.
+
+## 🧷 About
+
+This is a ready-to-use third person camera for your 3D games. It is highly configurable and its configurability allows you to use it in multiple ways:
+- Dynamic Follow
+- Fixed Perspective
+- Shoulder View
+- Over-The-Shoulder View
+
+## 🧤 How to use?
+
+1. Add the scene `ThirdPersonCamera.tscn` located at `addons\third-person-camera\third_person_camera` as child for you character node or any other node you want the camera to be attached to.
+2. Twerk the properties to fit you need.
+
+## 📖 Documentation
+
+- 1.2.0
