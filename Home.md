@@ -24,3 +24,4 @@ This is a ready-to-use third person camera for your 3D games. It is highly confi
 ## 📖 Documentation
 
 - [v1.2.0](https://github.com/JeanKouss/godot-third-person-camera/wiki/v1.2.0#v120)
+- [v1.3.0 (latest)](https://github.com/JeanKouss/godot-third-person-camera/wiki/v1.3.0-(latest)#v130-latest)
