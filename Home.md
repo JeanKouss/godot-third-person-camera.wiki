@@ -21,6 +21,14 @@ This is a ready-to-use third person camera for your 3D games. It is highly confi
 1. Add the scene `ThirdPersonCamera.tscn` located at `addons\third-person-camera\third_person_camera` as child for you character node or any other node you want the camera to be attached to.
 2. Twerk the properties to fit you need.
 
+### Playing the demo
+The demo scene is `TPC-demo/TestScene.tscn`. In order to make it works properly, you will need to set up some actions:
+- `front` : to move forward
+- `back` : to move backward
+- `left` : to move left
+- `right` : to move right
+- 'camera_shake` : to shake the camera
+
 ## 📖 Documentation
 
 - [v1.2.0](https://github.com/JeanKouss/godot-third-person-camera/wiki/v1.2.0#v120)
