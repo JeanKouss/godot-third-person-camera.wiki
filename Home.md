@@ -27,7 +27,7 @@ The demo scene is `TPC-demo/TestScene.tscn`. In order to make it works properly,
 - `back` : to move backward
 - `left` : to move left
 - `right` : to move right
-- 'camera_shake` : to shake the camera
+- `camera_shake` : to shake the camera
 
 ## 📖 Documentation
 
