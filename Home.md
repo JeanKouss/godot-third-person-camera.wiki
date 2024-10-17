@@ -18,10 +18,20 @@ This is a ready-to-use third person camera for your 3D games. It is highly confi
 
 ## 🧤 How to use?
 
+**Adding to the scene**
+
 1. Add the scene `ThirdPersonCamera.tscn` located at `addons\third-person-camera\third_person_camera` as child for you character node or any other node you want the camera to be attached to.
 2. Twerk the properties to fit you need.
 
-### Playing the demo
+**Previewing**
+1. Click the "Third Person Camera" button located at the bottom of the editor, to open the preview panel. 
+![image](https://github.com/user-attachments/assets/cd6a51f0-908a-499b-865f-7cc2fe0ea424)
+2. Select a `ThirdPersonCamera` node
+
+
+
+## Playing the demo
+
 The demo scene is `TPC-demo/TestScene.tscn`. In order to make it works properly, you will need to set up some actions:
 - `front` : to move forward
 - `back` : to move backward
